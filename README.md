@@ -1,4 +1,4 @@
-# Proposito del Proyecto: Automatizacion de la página https://www.saucedeo.com
+# Propósito del Proyecto: Automatización de la página https://www.saucedemo.com
 
 # Autor: Silvia Borello
 
